@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "SRQ-.#####",
+ "creation": "2025-08-08 15:34:05.119179",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "client_name",
+  "client_mobile",
+  "column_break_yfan",
+  "client_email",
+  "service_type",
+  "section_break_bisq",
+  "descriptions",
+  "attachment",
+  "column_break_yzmz",
+  "assigned_to",
+  "signature_status",
+  "signed_file",
+  "section_break_tgak",
+  "comments"
+ ],
+ "fields": [
+  {
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Client Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "client_email",
+   "fieldtype": "Data",
+   "label": "Client Email"
+  },
+  {
+   "fieldname": "client_mobile",
+   "fieldtype": "Data",
+   "label": "Client Mobile"
+  },
+  {
+   "fieldname": "column_break_yfan",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_type",
+   "fieldtype": "Select",
+   "label": "Service Type",
+   "options": "\nITR\nGST Filing\nAudit\nTDS"
+  },
+  {
+   "fieldname": "section_break_bisq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "descriptions",
+   "fieldtype": "Small Text",
+   "label": "Descriptions"
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "column_break_yzmz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "label": "Assigned To",
+   "options": "User"
+  },
+  {
+   "fieldname": "signature_status",
+   "fieldtype": "Select",
+   "label": "Signature Status",
+   "options": "\nNot Sent\nPending\nSigned"
+  },
+  {
+   "fieldname": "signed_file",
+   "fieldtype": "Attach",
+   "label": "Signed File"
+  },
+  {
+   "fieldname": "section_break_tgak",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "comments",
+   "fieldtype": "Table",
+   "label": "Comments",
+   "options": "Service Request Comment"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-12 12:44:41.956463",
+ "modified_by": "Administrator",
+ "module": "service request mng",
+ "name": "Service Request",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

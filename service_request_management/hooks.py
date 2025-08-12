@@ -137,13 +137,11 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+    "Service Request": {
+        "before_insert": "service_request_management.service_request_mng.doctype.service_request.service_request.before_insert"
+    }
+}
 
 # Scheduled Tasks
 # ---------------
